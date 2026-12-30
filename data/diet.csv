@@ -40,3 +40,7 @@ Acne,"['Acne Diet', 'Low-Glycemic Diet', 'Hydration', 'Fruits and vegetables', '
 Urinary tract infection,"['UTI Diet', 'Hydration', 'Cranberry juice', 'Probiotics', 'Vitamin C-rich foods']"
 Psoriasis,"['Psoriasis Diet', 'Anti-Inflammatory Diet', 'Omega-3-rich foods', 'Fruits and vegetables', 'Whole grains']"
 Impetigo,"['Impetigo Diet', 'Antibiotic treatment', 'Fruits and vegetables', 'Hydration', 'Protein-rich foods']"
+
+Influenza (Flu),"['Flu Recovery Diet', 'Warm fluids and soups', 'Vitamin C-rich fruits', 'Herbal tea with honey', 'Light easy-to-digest meals']"
+COVID-19,"['Immune-Support Diet', 'Warm liquids and soups', 'Protein-rich foods', 'Fruits and vegetables', 'Adequate hydration']"
+Bronchitis,"['Lung-Soothing Diet', 'Warm herbal tea with honey', 'Anti-inflammatory foods (ginger, turmeric)', 'Plenty of warm fluids', 'Avoid cold and fried foods']"

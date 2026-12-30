@@ -2,24 +2,120 @@ Symptom,Possible Disease,Description,Precautions,Medications,Workout,Diet
 Fever,Influenza (Flu),"A viral infection affecting the respiratory system, causing body temperature to rise as the immune system fights it off.","Rest and stay hydrated
 Isolate from others to avoid spreading
 Monitor temperature regularly
-Seek care if fever exceeds 103°F (39.4°C) or lasts >3 days",Acetaminophen or ibuprofen for fever/aches (as directed on label); consult a doctor before antivirals,Avoid exercise until fever resolves; light stretching only once recovered,"Warm fluids, soups, herbal tea, fruits rich in vitamin C"
+Seek care if fever exceeds 103°F (39.4°C) or lasts >3 days",Paracetamol / Dolo 650 Tablet (Acetaminophen) or Brufen Tablet (Ibuprofen) for fever/aches (as directed on label); consult a doctor before antivirals,Avoid exercise until fever resolves; light stretching only once recovered,"Warm fluids, soups, herbal tea, fruits rich in vitamin C"
 Cough,Common Cold / Bronchitis,"Inflammation of the airways or throat, often from a viral infection, causing irritation and mucus production.","Cover mouth when coughing
 Avoid smoke/dust exposure
 Stay hydrated
-See a doctor if cough persists >2–3 weeks or brings up blood",Cough suppressants (dextromethorphan) or expectorants (guaifenesin); throat lozenges,Avoid strenuous activity; gentle walking if energy allows,"Warm liquids, honey with warm water, avoid cold/fried foods"
+See a doctor if cough persists >2–3 weeks or brings up blood",Benadryl / Alex Syrup (Dextromethorphan) or Mucinex Tablet (Guaifenesin); Strepsils lozenges (Amylmetacresol + Dichlorobenzyl Alcohol),Avoid strenuous activity; gentle walking if energy allows,"Warm liquids, honey with warm water, avoid cold/fried foods"
 Sneeze (excessive),Allergic Rhinitis,"An allergic reaction to airborne particles (pollen, dust, pet dander) causing inflammation of the nasal passages.","Identify and avoid triggers
 Keep windows closed during high pollen days
 Use air purifiers
-Wash bedding regularly","Antihistamines (cetirizine, loratadine); nasal corticosteroid sprays if recommended by a doctor",Regular exercise is fine; avoid outdoor workouts on high-pollen days,"Anti-inflammatory foods (ginger, turmeric); avoid known allergens"
+Wash bedding regularly","Cetzine / Zyrtec Tablet (Cetirizine), Claritin Tablet (Loratadine); Flonase / Nasacort nasal spray (Fluticasone / Triamcinolone) if recommended by a doctor",Regular exercise is fine; avoid outdoor workouts on high-pollen days,"Anti-inflammatory foods (ginger, turmeric); avoid known allergens"
 Stomach pain,Gastritis,"Inflammation of the stomach lining, often from infection, NSAID overuse, or excess acid, causing pain and discomfort.","Avoid spicy/fatty/acidic foods
 Limit alcohol and NSAIDs
 Eat smaller, frequent meals
-See a doctor if pain is severe or persistent","Antacids, H2 blockers (famotidine), or proton pump inhibitors (as advised by a doctor)",Light walking; avoid intense core exercises until resolved,"Bland diet (rice, bananas, toast), avoid caffeine/spicy food"
+See a doctor if pain is severe or persistent","Digene / Gelusil (Antacid), Pepcid / Famocid Tablet (Famotidine), or Pan-40 / Omez Tablet (Pantoprazole / Omeprazole) as advised by a doctor",Light walking; avoid intense core exercises until resolved,"Bland diet (rice, bananas, toast), avoid caffeine/spicy food"
 Chest pain,GERD (Acid Reflux),"Backflow of stomach acid into the esophagus causing burning chest discomfort. Note: chest pain can also signal heart-related issues, so severe or crushing pain needs emergency evaluation.","Avoid lying down right after eating
 Elevate head while sleeping
 Avoid trigger foods (spicy, fatty, caffeine)
-Seek emergency care for sudden severe chest pain, pressure, or pain radiating to arm/jaw",Antacids or proton pump inhibitors (omeprazole) as directed,Avoid heavy lifting or intense exercise right after meals,"Smaller meals, avoid citrus/spicy/fried foods, no late-night eating"
+Seek emergency care for sudden severe chest pain, pressure, or pain radiating to arm/jaw",Digene / Gelusil (Antacid) or Omez / Prilosec Tablet (Omeprazole) as directed,Avoid heavy lifting or intense exercise right after meals,"Smaller meals, avoid citrus/spicy/fried foods, no late-night eating"
 Knee pain,Osteoarthritis,"Degeneration of joint cartilage, commonly from age or overuse, leading to stiffness and pain in the knee joint.","Avoid high-impact activities
 Maintain healthy weight to reduce joint stress
 Use knee support if needed
-Consult a doctor if swelling or instability occurs","NSAIDs (ibuprofen, naproxen) for pain/inflammation, as directed","Low-impact exercise: swimming, cycling, gentle stretching","Anti-inflammatory diet (omega-3s, leafy greens); avoid excess sugar/processed food"
+Consult a doctor if swelling or instability occurs","Brufen Tablet (Ibuprofen) or Naprosyn Tablet (Naproxen) for pain/inflammation, as directed","Low-impact exercise: swimming, cycling, gentle stretching","Anti-inflammatory diet (omega-3s, leafy greens); avoid excess sugar/processed food"
+Vomiting,Gastroenteritis (Stomach Bug / Food Poisoning),"Vomiting most commonly comes from everyday causes such as food poisoning, stomach viruses (gastroenteritis), acid reflux, motion sickness, or migraines. Seek urgent care if accompanied by severe chest pain, blood in vomit, stiff neck, or signs of severe dehydration.","Take small, frequent sips of water or ORS (oral rehydration solution)
+Avoid solid, spicy, oily, and dairy foods until vomiting settles
+Rest and slowly return to bland foods (toast, rice, bananas)
+Seek medical care if vomiting lasts >24 hours or you cannot keep fluids down","Ondem / Emeset Tablet (Ondansetron), Domstal Tablet (Domperidone), or Electral ORS (Oral Rehydration Salts); consult a doctor before taking antiemetics","Rest only; avoid exercise until hydrated and recovered","ORS, clear broths, ginger tea, coconut water, then bland foods (bananas, rice, toast)"
+Nausea,Gastroenteritis / Indigestion,"Nausea is a common uneasy stomach sensation often triggered by food poisoning, mild stomach bugs, acidity, motion sickness, stress, or migraine.","Sip cool water or ginger tea slowly
+Eat small, plain meals and avoid strong odors
+Avoid greasy, spicy, and very sweet foods
+Consult a doctor if persistent or paired with severe abdominal pain or high fever","Ondem Tablet (Ondansetron), Domstal Tablet (Domperidone), or Digene / Gelusil (Antacid) as advised by a doctor","Gentle rest; avoid intense workouts until nausea subsides","Plain crackers, toast, bananas, rice, ginger tea, clear fluids"
+Headache,Migraine / Tension Headache,"Most everyday headaches are tension headaches or migraines caused by stress, dehydration, lack of sleep, skipped meals, or eye strain. Seek urgent care for a sudden severe 'thunderclap' headache or headache with weakness/confusion.","Rest in a quiet, dark room
+Drink water and avoid skipping meals
+Apply a cool or warm compress to the forehead or neck
+See a doctor if headaches are frequent, worsening, or follow a head injury","Paracetamol / Dolo 650 Tablet (Acetaminophen), Brufen Tablet (Ibuprofen), or Suminat Tablet (Sumatriptan, for diagnosed migraines)","Rest during active headache; gentle neck/shoulder stretching afterward","Stay well hydrated, regular balanced meals, limit excess caffeine and alcohol"
+Diarrhoea,Gastroenteritis (Food Poisoning / Stomach Bug),"Diarrhoea is usually caused by a viral or bacterial stomach infection, food intolerance, or contaminated food/water.","Drink ORS frequently to replace lost fluids and salts
+Avoid spicy, fried, caffeinated, and dairy foods
+Wash hands thoroughly to prevent spread
+See a doctor if there is high fever, blood in stool, or signs of dehydration","Electral ORS (Oral Rehydration Salts), Econorm / Darolac Capsule (Probiotics), or Eldoper Tablet (Loperamide, if no fever/blood in stool)","Avoid strenuous exercise until hydrated and recovered","BRAT diet (bananas, rice, applesauce, toast), clear soups, coconut water"
+Dizziness,Vertigo / Low Blood Pressure / Dehydration,"Dizziness often stems from dehydration, standing up too quickly, low blood sugar, inner ear issues (vertigo), or fatigue.","Sit or lie down immediately to prevent falling
+Drink water or an electrolyte solution
+Avoid sudden head or body movements
+Seek urgent care if paired with chest pain, slurred speech, or one-sided weakness","Vertin / Serc Tablet (Betahistine) or Stugeron Tablet (Cinnarizine) for vertigo; Electral ORS (Oral Rehydration Salts) if dehydrated","Avoid driving or intense exercise until steady; gentle balance exercises once cleared","Hydration, small regular meals, balanced salt intake (unless advised otherwise)"
+Fatigue,Viral Recovery / Sleep Deficiency / Nutritional Deficiency,"Fatigue commonly results from poor sleep, stress, dehydration, recovering from a mild infection, or low iron/vitamin levels.","Prioritize 7-9 hours of restful sleep
+Stay hydrated and eat balanced, nutrient-rich meals
+Take short breaks during long screen or work sessions
+Consult a doctor if fatigue persists for more than 2 weeks","Vitamin B-Complex / Becadexamin Capsule (Multivitamin), Shelcal Tablet (Calcium + Vitamin D3), or Orofer-XT Tablet (Ferrous Ascorbate + Folic Acid, if iron-deficient)","Light walking and gentle stretching; avoid overexertion","Protein-rich foods, leafy greens, fruits, whole grains, plenty of water"
+Skin rash,Allergy / Contact Dermatitis / Fungal Infection,"Skin rashes are frequently caused by mild allergic reactions, contact irritation (soaps, plants, fabrics), heat, or superficial fungal infections.","Keep the affected area clean and dry
+Avoid scratching and harsh soaps or fragrances
+Apply a cool compress for itching
+See a doctor if the rash spreads rapidly, blisters, or comes with fever/breathing trouble","Cetzine / Zyrtec Tablet (Cetirizine), Calamine Lotion (Zinc Oxide + Ferric Oxide), or Candid Cream (Clotrimazole, if fungal)","Avoid heavy sweating in tight clothing until the rash improves","Anti-inflammatory foods, adequate hydration, avoid suspected trigger foods"
+Itching,Allergy / Dry Skin / Fungal Infection,"Itching is commonly caused by dry skin, mild allergic reactions, insect bites, or fungal skin infections.","Apply a fragrance-free moisturizer or cool compress
+Keep skin clean and avoid scratching to prevent infection
+Wear loose, breathable cotton clothing
+Consult a doctor if itching is persistent or accompanied by yellowing of skin/eyes","Cetzine / Allegra Tablet (Cetirizine / Fexofenadine) or Calamine Lotion (Zinc Oxide + Ferric Oxide)","Shower promptly after sweating and wear breathable clothes","Hydrating fruits, omega-3-rich foods, plenty of water"
+Acidity,GERD (Acid Reflux / Heartburn),"Acidity occurs when stomach acid flows back into the food pipe, often triggered by spicy/oily foods, late meals, caffeine, or stress.","Avoid spicy, oily, acidic, and caffeinated foods
+Do not lie down for 2-3 hours after eating
+Eat smaller, more frequent meals
+Consult a doctor if symptoms occur frequently or cause trouble swallowing","Digene / Gelusil (Aluminium Hydroxide + Magnesium Hydroxide), Pan-40 Tablet (Pantoprazole), or Omez Tablet (Omeprazole)","Light walking after meals; avoid lying flat or intense core workouts right after eating","Oatmeal, bananas, curd/probiotics, non-citrus fruits, plenty of water"
+Indigestion,GERD / Mild Gastritis,"Indigestion (dyspepsia) commonly causes upper stomach fullness, bloating, or discomfort after eating.","Eat slowly and avoid overeating
+Limit greasy, spicy, and carbonated drinks
+Take a gentle walk after meals
+See a doctor if indigestion is severe, persistent, or paired with unexplained weight loss","Digene / Gelusil (Antacid), Pan-40 Tablet (Pantoprazole), or Domstal Tablet (Domperidone, if advised)","Gentle post-meal walking","Small bland meals, ginger or peppermint tea, fiber-rich foods"
+Constipation,Dietary Constipation / Low Fiber,"Constipation is most commonly caused by low fiber intake, inadequate water, lack of movement, or routine changes.","Increase daily water intake
+Add fiber-rich foods (fruits, vegetables, whole grains)
+Do not ignore the urge to pass stool
+Consult a doctor if constipation lasts >2 weeks or causes severe pain/bleeding","Dulcolax Tablet (Bisacodyl), Cremaffin Syrup (Milk of Magnesia + Liquid Paraffin), or Isabgol Husk (Psyllium Husk)","Regular daily walking and light cardio stimulate digestion","High-fiber foods (oats, apples, papaya, leafy greens), warm water, prunes"
+Throat irritation,Common Cold / Viral Sore Throat,"Throat irritation or sore throat is usually due to a viral cold, allergies, dry air, or voice strain.","Gargle with warm salt water 2-3 times a day
+Sip warm liquids such as tea with honey
+Avoid smoke, dust, and very cold drinks
+See a doctor if severe pain, high fever, or white patches develop","Strepsils Lozenges (Amylmetacresol + Dichlorobenzyl Alcohol), Paracetamol / Dolo 650 Tablet (Acetaminophen), or Cetzine Tablet (Cetirizine)","Light activity only; rest your voice","Warm soups, herbal tea with honey, warm water, soft foods"
+Runny nose,Common Cold / Allergic Rhinitis,"A runny nose is typically caused by a viral common cold or airborne allergies (dust, pollen, pet dander).","Use saline nasal spray or steam inhalation
+Stay hydrated with warm fluids
+Wash hands frequently and avoid allergens
+See a doctor if symptoms last >10 days or worsen","Cetzine / Zyrtec Tablet (Cetirizine), Sinarest Tablet (Paracetamol + Phenylephrine + Chlorpheniramine), or Nasivion Spray (Oxymetazoline, short-term)","Light walking if energy allows; avoid dusty outdoor areas","Warm soups, vitamin C-rich fruits, ginger tea, plenty of fluids"
+Congestion,Common Cold / Sinus Congestion,"Nasal or chest congestion commonly comes from a viral cold, allergies, or mild sinus irritation.","Use steam inhalation or a cool-mist humidifier
+Drink plenty of warm fluids to thin mucus
+Try a saline nasal rinse
+Consult a doctor if paired with high fever or severe facial pain","Nasivion / Otrivin Nasal Spray (Oxymetazoline, max 3 days), Sinarest Tablet (Phenylephrine + Paracetamol), or Mucinex Tablet (Guaifenesin)","Rest or light walking; steam shower helps open airways","Warm broths, herbal teas, spicy warm soups in moderation, hydration"
+Chills,Influenza (Flu) / Viral Fever,"Chills often occur at the start of a viral fever, flu, or mild infection as the body raises its temperature.","Rest under a light blanket and avoid getting overheated
+Monitor body temperature regularly
+Stay well hydrated with warm fluids
+Seek care if paired with high fever (>103°F), stiff neck, or confusion","Paracetamol / Dolo 650 Tablet (Acetaminophen) or Brufen Tablet (Ibuprofen) as directed","Avoid exercise until fever and chills resolve","Warm soups, herbal teas, ORS, light nutritious meals"
+Sweating,Fever Resolution / Heat / Stress,"Mild sweating commonly occurs as a fever breaks, in warm weather, or with stress/anxiety. Seek urgent care if cold sweats happen with chest pain or shortness of breath.","Cool down in a ventilated space and wear breathable clothes
+Drink water or electrolytes to replace fluids
+Check temperature and blood sugar if feeling shaky
+Seek emergency care for sudden cold sweats with chest pain or dizziness","Electral ORS (Oral Rehydration Salts); Paracetamol / Dolo 650 Tablet (Acetaminophen) if fever is present","Pause intense activity until cooled down and hydrated","Water, coconut water, electrolyte drinks, light balanced meals"
+Muscle pain,Muscle Strain / Viral Body Ache,"Muscle pain commonly follows physical exertion, poor posture, stress, or a mild viral illness like the flu.","Rest the sore muscle group
+Apply a warm or cold compress for 15-20 minutes
+Do gentle stretching once acute soreness eases
+See a doctor if swelling, redness, or severe weakness develops","Paracetamol / Dolo 650 Tablet (Acetaminophen), Brufen Tablet (Ibuprofen), or Volini / Diclogel (Topical Diclofenac)","Gentle stretching and light walking; rest strained muscles","Protein-rich foods, bananas (potassium), adequate hydration"
+Back pain,Muscle Strain / Posture-Related Backache,"Most back pain is caused by muscle strain, prolonged sitting, poor posture, or heavy lifting.","Maintain upright posture and avoid prolonged bed rest
+Apply a heat pack or cold compress
+Avoid heavy lifting while recovering
+See a doctor if pain radiates down the leg or causes numbness/weakness","Brufen / Voveran Tablet (Ibuprofen / Diclofenac), Paracetamol / Dolo 650 Tablet (Acetaminophen), or Volini Gel (Topical Diclofenac)","Gentle walking, cat-cow stretches, and core strengthening once pain eases","Anti-inflammatory foods, calcium/vitamin D-rich foods, hydration"
+Neck pain,Muscle Strain / Cervical Spondylosis,"Neck pain is frequently caused by prolonged screen posture, sleeping awkwardly, or mild muscle strain.","Take frequent breaks from screens and keep monitor at eye level
+Apply a warm compress or gentle ice pack
+Perform slow, gentle neck stretches
+Seek care if paired with fever/stiff neck, numbness, or arm weakness","Paracetamol / Dolo 650 Tablet (Acetaminophen), Brufen Tablet (Ibuprofen), or Volini Gel (Topical Diclofenac)","Gentle neck mobility stretches and posture exercises","Hydration, balanced anti-inflammatory diet"
+Stiff neck,Muscle Strain / Tension,"A stiff neck is usually due to sleeping position, prolonged desk posture, or muscle tension. Seek urgent care if paired with high fever, severe headache, or light sensitivity.","Apply a warm compress to relax tight muscles
+Stretch the neck slowly without forcing movement
+Adjust pillow support for sleep
+Seek urgent medical care if paired with high fever and severe headache","Paracetamol / Dolo 650 Tablet (Acetaminophen), Brufen Tablet (Ibuprofen), or Myospaz Tablet (Chlorzoxazone + Paracetamol, if advised)","Gentle neck stretches and shoulder rolls","Hydration and magnesium-rich foods (nuts, leafy greens)"
+Burning micturition,Urinary Tract Infection (UTI),"Burning during urination is most commonly caused by a urinary tract infection (UTI) or mild urinary tract irritation.","Drink plenty of water to flush the urinary tract
+Avoid caffeine, alcohol, and spicy foods
+Maintain good personal hygiene
+Consult a doctor promptly for urine testing and proper antibiotics","Norflox / Cifran Tablet (Norfloxacin / Ciprofloxacin, prescribed), Nitrofurantoin / Martifur Tablet (Nitrofurantoin, prescribed), or Pyridium Tablet (Phenazopyridine)","Light activity; stay well hydrated","Plenty of water, unsweetened cranberry juice, vitamin C-rich foods, probiotics"
+Breathlessness,Bronchial Asthma / Respiratory Irritation,"Shortness of breath can come from asthma, bronchitis, respiratory infections, or anxiety. Sudden or severe breathlessness requires emergency medical evaluation.","Sit upright and take slow, calm breaths
+Move away from smoke, dust, or strong triggers
+Use a prescribed rescue inhaler if you have asthma
+Seek emergency care for sudden, severe, or worsening breathlessness","Asthalin / Ventolin Inhaler (Salbutamol, prescribed) or Budecort Inhaler (Budesonide, prescribed); consult a doctor immediately for evaluation","Avoid strenuous exercise until evaluated by a doctor","Warm fluids, light anti-inflammatory foods, avoid cold/fried triggers"
+Loss of appetite,Viral Recovery / Gastritis / Stress,"Temporary loss of appetite is common during mild viral infections, stomach upset, stress, or fatigue.","Eat small, frequent, appetizing meals
+Stay hydrated with soups, smoothies, and water
+Avoid greasy or overly heavy foods
+See a doctor if it lasts more than a week or causes unexplained weight loss","Digene / Gelusil (Antacid, if acidity-related) or Becadexamin Capsule (Multivitamin) as advised","Gentle walking before meals may help appetite","Nutrient-dense soups, yogurt, fruits, smoothies, light proteins"
+Dehydration,Fluid Loss / Heat / Gastroenteritis,"Dehydration happens when the body loses more fluids than it takes in—commonly from heat, sweating, vomiting, diarrhoea, or fever.","Drink ORS (oral rehydration solution) or water in steady sips
+Rest in a cool environment
+Avoid alcohol and excess caffeine
+Seek urgent care for confusion, fainting, or inability to keep fluids down","Electral ORS / Enerzal (Oral Rehydration Salts + Electrolytes)","Avoid exercise until fully rehydrated","Water, coconut water, ORS, watermelon, clear soups"
